@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هل أنت قوي؟</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #202b40, #080b12 65%);
+  font-family: Arial, sans-serif;
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+  padding: 35px 22px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px #0008;
+}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+p {
+  color: #aeb8ca;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  border: 0;
+  padding: 17px 10px;
+  border-radius: 13px;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .2s;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+.yes {
+  background: #167d58;
+}
+
+.no {
+  background: #a33b43;
+}
+
+#videoSection {
+  display: none;
+  margin-top: 25px;
+}
+
+iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div id="question">
+    <h1>هل أنت قوي؟</h1>
+    <p>أجب بصراحة... هل تملك الشجاعة؟</p>
+
+    <div class="buttons">
+      <button class="yes" onclick="showVideo()">نعم، أنا قوي</button>
+      <button class="no" onclick="showVideo()">لا، لست قوياً</button>
+    </div>
+  </div>
+
+  <div id="videoSection">
+    <h2>شاهد المفاجأة!</h2>
+
+    <iframe
+      src="https://drive.google.com/file/d/16c1r_KDQ_uyDkGK79ju7VXioLJMwI9ng/preview"
+      allow="autoplay; fullscreen"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</div>
+
+<script>
+function showVideo() {
+  document.getElementById("question").style.display = "none";
+  document.getElementById("videoSection").style.display = "block";
+}
+</script>
+
+</body>
+</html>
